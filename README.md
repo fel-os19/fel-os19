@@ -1,37 +1,45 @@
 # Felipe Grandón
 
-**Computer science student · Software development · AI & automation**
+**Estudiante de Ingeniería Informática | Desarrollo de software e investigación tecnológica**
 
-I build software projects and explore applied computing, with an interest in turning ideas into useful, reliable tools. I am based in the Maule Region, Chile, and open to remote junior and trainee opportunities.
+Desarrollo proyectos de software orientados a resolver problemas reales mediante programación, inteligencia artificial y automatización.
 
-[Portfolio](https://fel-os19.github.io/) · [Gmeria showcase](https://github.com/fel-os19/gmeria-showcase) · [Contact](mailto:fgrandon.os19@gmail.com)
+Actualmente busco oportunidades laborales junior y trainee en informática.
 
-## Selected projects
+[Portafolio web](https://fel-os19.github.io/) · [Gmeria](https://github.com/fel-os19/gmeria-showcase) · [Contacto](mailto:fgrandon.os19@gmail.com)
 
-| Project | Focus |
-| --- | --- |
-| [Gmeria Showcase](https://github.com/fel-os19/gmeria-showcase) | Independent AI-assisted knowledge management and audio transcription PWA. Public technical documentation; application source remains private. |
-| [Professional portfolio](https://github.com/fel-os19/fel-os19.github.io) | Responsive bilingual web portfolio and project documentation. |
+## Áreas de interés
 
-## Technical background
+- Ciencia e ingeniería de datos.
+- Inteligencia artificial y aprendizaje automático.
+- Ciberseguridad.
+- Investigación informática.
+- Automatización de procesos e integración de IA.
 
-- **Programming:** Python, C; foundations of C++, SQL, JavaScript, HTML and CSS.
-- **Project experience:** Cloudflare Workers, D1, web development, Git and GitHub.
-- **Academic foundations:** algorithms, graph theory, combinatorial optimization, concurrent programming and data science.
-- **Learning:** four IBM / Coursera data science certifications.
+## Proyectos destacados
 
-## Research and career interests
+| Proyecto | Descripción |
+|---|---|
+| [Gmeria](https://github.com/fel-os19/gmeria-showcase) | Aplicación de transcripción de audio, gestión del conocimiento y memoria asistida por inteligencia artificial. |
+| [Portafolio profesional](https://fel-os19.github.io/) | Sitio web bilingüe con proyectos, currículum y certificaciones. |
 
-Data science and engineering · Artificial intelligence and machine learning · Cybersecurity · Computer science research · Process automation and AI integrations.
+## Competencias técnicas
 
-## Education
+- **Programación:** Python, C y fundamentos de C++, SQL y JavaScript.
+- **Desarrollo web:** HTML, CSS y aplicaciones PWA.
+- **Infraestructura:** Cloudflare Workers y D1.
+- **Herramientas:** Git, GitHub, MATLAB y Jupyter.
+- **Fundamentos:** algoritmos, estructuras de datos, teoría de grafos, optimización y concurrencia.
 
-- **Universidad de Concepción** — Ingeniería Civil Informática (2024–present).
-- **Universidad Autónoma de Chile** — Ingeniería en Informática, online; admitted for March 2027.
+## Formación académica
 
-<details>
-<summary>Sobre mí — Español</summary>
+- Universidad de Concepción — Ingeniería Civil Informática (2024 – actualidad).
+- Universidad Autónoma de Chile — Ingeniería en Informática, modalidad online. Ingreso en marzo de 2027.
 
-Estudiante de informática de la Región del Maule. Desarrollo Gmeria, un proyecto independiente de transcripción de audio y gestión del conocimiento con IA. Me interesa la ciencia de datos, la inteligencia artificial, la ciberseguridad, la investigación informática y la automatización de procesos. Busco oportunidades junior o trainee para aplicar mis conocimientos en proyectos reales.
+## Certificaciones
 
-</details>
+Cuatro certificaciones de IBM / Coursera relacionadas con programación en Python y ciencia de datos.
+
+## Disponibilidad laboral
+
+Región del Maule, Chile. Disponible para oportunidades de trabajo remoto y proyectos de investigación aplicada.
